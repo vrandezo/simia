@@ -6,7 +6,10 @@ slug: "social-web-and-knowledge-management"
 aliases:
   - "/wiki/Social_Web_and_Knowledge_Management"
 tags:
-  []
+  - Nodix
+  - English
+  - social web
+  - Semantic Web
 ---
 
 Obviously, the social web is coming. And it's also coming to this year's
@@ -27,5 +30,3 @@ will like the [SWKM workshop](SWKM2008 "wikilink") at the
 2008. All information can be found at the [Social Web and Knowledge
 management workshop
 website](http://km.aifb.uni-karlsruhe.de/ws/swkm2008).
-
-

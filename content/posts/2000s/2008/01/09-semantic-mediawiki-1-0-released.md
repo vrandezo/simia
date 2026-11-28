@@ -6,7 +6,9 @@ slug: "semantic-mediawiki-1-0-released"
 aliases:
   - "/wiki/Semantic_MediaWiki_1.0_released"
 tags:
-  []
+  - Semantic MediaWiki
+  - Nodix
+  - english
 ---
 
 After about two years of development and already with [installations all
@@ -47,5 +49,3 @@ to the code increase, and also to see the mailing lists being very
 lively. Personally, I am very happy to see Semantic MediaWiki flourish
 as it does, and I am thankful to Markus for starting this year (or
 rather ending the last) with such a great step.
-
-

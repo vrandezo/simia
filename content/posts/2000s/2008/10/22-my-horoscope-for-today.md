@@ -6,7 +6,8 @@ slug: "my-horoscope-for-today"
 aliases:
   - "/wiki/My_horoscope_for_today"
 tags:
-  []
+  - Simia
+  - english
 ---
 
 Here's my horoscope for today:
@@ -22,5 +23,3 @@ work.*
 [iGoogle](http://www.google.com/ig))
 
 How the heck did they know??
-
-

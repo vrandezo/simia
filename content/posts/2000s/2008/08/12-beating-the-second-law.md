@@ -6,7 +6,11 @@ slug: "beating-the-second-law"
 aliases:
   - "/wiki/Beating_the_Second_Law"
 tags:
-  []
+  - linkpost
+  - science
+  - Semantic Web
+  - Simia
+  - english
 ---
 
 [Yihon Ding](http://www.mybloglog.com/buzz/members/Yihong-Ding/) has an

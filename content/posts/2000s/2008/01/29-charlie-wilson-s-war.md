@@ -6,7 +6,10 @@ slug: "charlie-wilson-s-war"
 aliases:
   - "/wiki/Charlie_Wilson's_War"
 tags:
-  []
+  - Simia
+  - Deutsch
+  - movie
+  - review
 ---
 
 Ein einfacher Kongressmann (Tom Hanks). Eine sehr rechte reiche
@@ -40,5 +43,3 @@ Deutschland am 7. Februar 2008 in den Kinos an.*
 
   - [Trailer bei
     Apple](http://www.apple.com/trailers/universal/charliewilsonswar/)
-
-

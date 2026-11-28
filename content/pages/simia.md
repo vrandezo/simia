@@ -15,7 +15,7 @@ tags:
 [Denny Vrandečić](Denny "wikilink"), and reflects his interests,
 hobbies, research, and whatever else he wants to express here. It used
 to be called **Nodix**, but there were some issues with
-the name. It was renamed to Simia end of 2007. Simia -- in its
+the name. It was renamed to Simia on 14 January 2008. Simia -- in its
 Nodix incarnation -- was created 14 January 2001, exactly one day before
 [Wikipedia](https://wikipedia.org/).
 
@@ -40,7 +40,7 @@ The name *Simia* has several connotations:
 And I like the sound of the word.
 
 
-**Nodix** was the former name of this website (used from 2001-2007)
+**Nodix** was the former name of this website (used from 2001-2008)
 before it was renamed to **Simia**.
 
 Nodix was started 14 January 2001, back then as a website about the

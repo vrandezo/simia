@@ -6,7 +6,12 @@ slug: "popculture-in-logics"
 aliases:
   - "/wiki/Popculture_in_logics"
 tags:
-  []
+  - logic
+  - riddle
+  - math
+  - Simia
+  - english
+  - music
 ---
 
 1.  You ⊑ ∀need.Love (Lennon, 1967)
@@ -56,5 +61,3 @@ sɔıɹʎl ǝɥʇ pǝʇnqıɹʇʇɐ ʎǝlɹɐɯ ˙"ʎɹɔ ʇou" sʍolloɟ "uɐɯ
 ǝɹǝɥʇ ˙ǝʌlǝʍʇ
 
 </div>
-
-

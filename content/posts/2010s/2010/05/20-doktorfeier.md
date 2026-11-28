@@ -11,7 +11,7 @@ tags:
   - Denny
 ---
 
-[English](#English "wikilink") - [Deutsch](#Deutsch "wikilink")
+[English](#English) - [Deutsch](#Deutsch)
 
 ## English
 

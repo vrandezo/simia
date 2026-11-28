@@ -6,7 +6,11 @@ slug: "england-eagerly-lacking-cofidence"
 aliases:
   - "/wiki/England_eagerly_lacking_cofidence"
 tags:
-  []
+  - linkpost
+  - Simia
+  - english
+  - Croatia
+  - sports
 ---
 
 My [Google Alerts](http://www.google.com/alerts) just send me the
@@ -24,5 +28,3 @@ run](http://uk.reuters.com/article/sportsNews/idUKL864396420080908)**
 <small>Reuters UK - UK</small> By Igor Ilic ZAGREB (Reuters) - England
 hope to put behind their gloomy recent experiences against Croatia when
 they travel to Zagreb on Wednesday for an ...
-
-

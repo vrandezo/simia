@@ -6,7 +6,10 @@ slug: "certificate-of-coolness"
 aliases:
   - "/wiki/Certificate_of_Coolness"
 tags:
-  []
+  - Semantic Web
+  - Simia
+  - english
+  - trip report
 ---
 
 Now that the *[Cool URIs for the Semantic
@@ -19,5 +22,3 @@ On a different note: I know, I should have blogged from New Zealand. It
 sure was beautiful Maybe I will still blog about it a bit later. My
 [sister](Rozana "wikilink") has blogged extensively, and also made a few
 great pictures, take a look over there if you're interested.
-
-

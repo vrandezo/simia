@@ -6,7 +6,10 @@ slug: "darjeeling-limited"
 aliases:
   - "/wiki/Darjeeling_Limited"
 tags:
-  []
+  - Nodix
+  - movie
+  - review
+  - Deutsch
 ---
 
 Wunderschöner Film. Auch wenn der Sympatexter offenbar [nicht allzu
@@ -27,5 +30,3 @@ zueinander gefunden haben -- und das ist erst möglich, nachdem sie mit
 dem Gesicht nach vorne auf ein echtes Schicksal treffen.
 
   - [Trailer bei YouTube](http://www.youtube.com/watch?v=aO1bYukdvLI)
-
-

@@ -6,7 +6,9 @@ slug: "kindheitstraeume-wahr-werden-lassen"
 aliases:
   - "/wiki/Kindheitsträume_wahr_werden_lassen"
 tags:
-  []
+  - linkpost
+  - Nodix
+  - Deutsch
 ---
 
 [Randy Pausch](http://de.wikipedia.org/wiki/Randy_Pausch) ist Professor
@@ -29,5 +31,3 @@ wichtige Weisheiten zusammen.
 Vortrags](http://www.cs.virginia.edu/~robins/Randy_Last_Lecture_English_German_captions.html),
 mit Untertiteln in Deutsch oder Englisch, ist bei Google Video
 erhältlich. Sehenswert.
-
-

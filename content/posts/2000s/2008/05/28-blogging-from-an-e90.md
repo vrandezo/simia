@@ -6,7 +6,9 @@ slug: "blogging-from-an-e90"
 aliases:
   - "/wiki/Blogging_from_an_E90"
 tags:
-  []
+  - Simia
+  - english
+  - internal
 ---
 
 After pondering it for far too long, I finally got a new mobile phone: a
@@ -16,4 +18,4 @@ will learn to love the keyboard, really. Experimenting.
 
 But since it has a full keyboard, programming in Python is indeed an
 option. I had Python on my previous phone too, but heck, T9 is not cool
-to type code. 
+to type code.

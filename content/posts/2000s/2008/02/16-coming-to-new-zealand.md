@@ -6,7 +6,11 @@ slug: "coming-to-new-zealand"
 aliases:
   - "/wiki/Coming_to_New_Zealand"
 tags:
-  []
+  - trip report
+  - presentation
+  - Semantic MediaWiki
+  - Simia
+  - english
 ---
 
 Yes\! Three weeks of vacation in New Zealand, which is rumoured to be
@@ -22,5 +26,3 @@ Parry](http://www.aut.ac.nz/about/faculties/design_and_creative_technologies/ser
 that you're coming, he is my host.
 
 Looking forward to this trip a lot\!
-
-
