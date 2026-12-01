@@ -6,7 +6,9 @@ slug: "the-benefit-of-semantic-mediawiki"
 aliases:
   - "/wiki/The_benefit_of_Semantic_MediaWiki"
 tags:
-  []
+  - Semantic MediaWiki
+  - Semantic Nodix
+  - english
 ---
 
 ~~I can't comment on Tim O'Reilly's blog right now it seems, maybe my
@@ -57,5 +59,3 @@ Now, I am afraid since my feed's broken this message will not get picked
 up by PlanetRDF, and therefore no one will ever see it, darn\! :( And it
 seems I can't use trackback. I really need to update to a real blogging
 software.
-
-

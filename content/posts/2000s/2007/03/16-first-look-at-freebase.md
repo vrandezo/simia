@@ -6,7 +6,10 @@ slug: "first-look-at-freebase"
 aliases:
   - "/wiki/First_look_at_Freebase"
 tags:
-  []
+  - Semantic Web
+  - knowledge graph
+  - Semantic Nodix
+  - english
 ---
 
 I got the chance to get a close look at
@@ -119,5 +122,3 @@ Web terms](http://ontoworld.org/wiki/Semantic_Web_Vocabulary).
 All in all, I am looking forward to see Freebase fully deployed\! This
 is the most exciting Web thingy 2007 until now, and after [Yahoo\!
 pipes](http://pipes.yahoo.com/), and that was a tough one to beat.
-
-

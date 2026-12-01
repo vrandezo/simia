@@ -78,7 +78,7 @@ and if it will reduce the cost of running the site considerably, as I hope.
 ## Semantic MediaWiki (2007-2026)
 
 For more on the reasons why I switched from Semantic MediaWiki to the settings
-above, see this [post about switching Simia away from Semantic Mediawiki](/posts/switching-simia-way-from-semantic-mediawiki).
+above, see this [post about switching Simia away from Semantic Mediawiki](/posts/switching-simia-away-from-semantic-mediawiki).
 
 From 2007 to 2026, for almost two decades,
 [**Simia**](/pages/simia)

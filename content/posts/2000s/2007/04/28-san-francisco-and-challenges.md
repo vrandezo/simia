@@ -6,7 +6,11 @@ slug: "san-francisco-and-challenges"
 aliases:
   - "/wiki/San_Francisco_and_Challenges"
 tags:
-  []
+  - USA
+  - research
+  - trip report
+  - Semantic Nodix
+  - english
 ---
 
 Time is running totally crazy on me in the last few weeks. Right now I
@@ -23,9 +27,7 @@ mystery prize involved\! Hope to see as many of you as possible at the
 
 Yet another challenge with prizes is going on at
 [Centiare](http://www.centiare.com/). Believe it or not, you can
-actually make money with using a [Semantic
-MediaWiki](Semantic_MediaWiki "wikilink"), wih the [Centiare
-Prize 2007](http://www.centiare.com/Centiare_Prize_2007). Read more
+actually make money with using a
+[Semantic MediaWiki](https://en.wikipedia.org/wiki/Semantic_MediaWiki), wih the
+[Centiare Prize 2007](http://www.centiare.com/Centiare_Prize_2007). Read more
 there.
-
-
