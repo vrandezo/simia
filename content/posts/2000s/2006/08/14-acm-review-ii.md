@@ -6,7 +6,9 @@ slug: "acm-review-ii"
 aliases:
   - "/wiki/ACM_Review_II"
 tags:
-  []
+  - paper
+  - Semantic Nodix
+  - english
 ---
 
 Thanks to [Mary-Lynn
@@ -25,5 +27,3 @@ Sooo -- read our straightforward and easy to read
 By the way -- I still think ACM Computing Reviews should offer their
 reviews for free to the public. This would increase the impact of their
 reviews dramatically, and also the impact of the reviewed papers.
-
-

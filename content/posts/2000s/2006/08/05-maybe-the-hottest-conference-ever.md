@@ -6,7 +6,9 @@ slug: "maybe-the-hottest-conference-ever"
 aliases:
   - "/wiki/Maybe_the_hottest_conference_ever"
 tags:
-  []
+  - trip report
+  - Semantic Nodix
+  - english
 ---
 
 The [Wikipedia Hacking
@@ -52,5 +54,3 @@ And there are still two days to go. If you're around and like to meet,
 drop a note.
 
 Trust me — it all sounds like a dream to me.
-
-

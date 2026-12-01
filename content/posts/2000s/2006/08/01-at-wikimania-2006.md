@@ -6,7 +6,9 @@ slug: "at-wikimania-2006"
 aliases:
   - "/wiki/At_Wikimania_2006"
 tags:
-  []
+  - Semantic Nodix
+  - trip report
+  - english
 ---
 
 I am here in Boston now, walking the sacred grounds of Harvard and MIT,
@@ -20,5 +22,3 @@ how to reuse knowledge from a Semantic MediaWiki.
 
 If you're around Boston, MIT, Harvard, or if you even attend Wikimania
 and the Hacking Days, and want to meet -- contact me\!
-
-

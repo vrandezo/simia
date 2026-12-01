@@ -6,7 +6,9 @@ slug: "besser-spaet-als-nie"
 aliases:
   - "/wiki/Besser_spät_als_nie"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - Blogging
 ---
 
 Auch ich fang das Stöckchen. Wenn auch spät.
@@ -74,5 +76,3 @@ daheim passiert, auch wenn ich nicht daheim bin.
 Uh, ich glaube, Blogger, die ich kenne, haben das Stöckchen schon
 gefangen. Ich werfe die jetzt einfach mal in die Luft, mal sehen, wer
 fängt\! Linkt hierher, wenn ihr das Stöckchen gefangen habt\!
-
-

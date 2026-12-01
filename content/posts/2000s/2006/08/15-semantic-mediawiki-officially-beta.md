@@ -6,7 +6,9 @@ slug: "semantic-mediawiki-officially-beta"
 aliases:
   - "/wiki/Semantic_MediaWiki_officially_Beta"
 tags:
-  []
+  - Semantic MediaWiki
+  - english
+  - Semantic Nodix
 ---
 
 [Semantic MediaWiki](Semantic_MediaWiki "wikilink") has gone officially
@@ -33,5 +35,3 @@ Check out the new features on [ontoworld](ontoworld "wikilink"). Thanks
 for Markus and S for the coding marathon this weekend, that allowed to
 make this new release\! We are fetching bugs now, and planning 0.6, and
 our first big stress tests, with lots and lots of data...
-
-

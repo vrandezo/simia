@@ -6,7 +6,10 @@ slug: "wikimania-2006-is-over"
 aliases:
   - "/wiki/Wikimania_2006_is_over"
 tags:
-  []
+  - trip report
+  - Semantic Nodix
+  - english
+  - Wikipedia
 ---
 
 And it sure was one of the [hottest conferences
@@ -74,5 +77,3 @@ Wikipedia and Wikimania possible. Thanks to all these people for
 organizing this event and helping out\! I am looking forward to
 Wikimania 2007, wherever it will be. The bidding for hosting Wikimania
 2007 [are open](http://meta.wikimedia.org/wiki/Wikimania_2007)\!
-
-

@@ -6,7 +6,10 @@ slug: "volver"
 aliases:
   - "/wiki/Volver"
 tags:
-  []
+  - movie
+  - review
+  - Deutsch
+  - Nodix
 ---
 
 [Pedro
@@ -43,5 +46,3 @@ Drama. Komplizierte Familienkiste, bei der der nächste Schritt ein wenig
 zu leicht zu durchschauen ist (aber das ist ja bei jeder realistischen
 Familienkiste so), dafür aber der übernächste Schritt meist noch eine
 Überraschung bereithält. Sehenswert.
-
-

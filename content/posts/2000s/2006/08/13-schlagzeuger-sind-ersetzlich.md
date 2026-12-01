@@ -6,7 +6,10 @@ slug: "schlagzeuger-sind-ersetzlich"
 aliases:
   - "/wiki/Schlagzeuger_sind_ersetzlich"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - linkpost
+  - music
 ---
 
 Durch Maschinen. Diese Studie zeigt eine solche Möglichkeit.
@@ -20,5 +23,3 @@ Kameraschwenks und Perspektiven bestimmen. Wow.
 
 Weitere solche Videos bei Google. Die Animusic DVD gibt es auch, in
 deutlich besserer Qualität, zu kaufen.
-
-

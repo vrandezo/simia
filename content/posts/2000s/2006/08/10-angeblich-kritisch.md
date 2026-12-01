@@ -6,7 +6,11 @@ slug: "angeblich-kritisch"
 aliases:
   - "/wiki/Angeblich_kritisch"
 tags:
-  []
+  - linkpost
+  - Deutsch
+  - Nodix
+  - Web
+  - prediction
 ---
 
 Die Geschichte von
@@ -16,5 +20,3 @@ hervorragenden deutschen Übersetzung zu haben.
 
 Es geht darum, wie sich das Internet weiterentwickeln könnte. Eine recht
 spannende Version.
-
-
