@@ -6,7 +6,9 @@ slug: "das-stoeckchen-behalte-ich"
 aliases:
   - "/wiki/Das_Stöckchen_behalte_ich"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - Blogging
 ---
 
 So. Ich fange das nächste
@@ -57,5 +59,3 @@ Die Reihenfolge enspricht nicht der Relevanz.
 3.  John Lennon.
 4.  Lisa Simpson.
 5.  Der unbekannte Soldat.
-
-

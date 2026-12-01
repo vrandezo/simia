@@ -6,7 +6,10 @@ slug: "supporting-disaster-relief-with-semantics"
 aliases:
   - "/wiki/Supporting_disaster_relief_with_semantics"
 tags:
-  []
+  - linkpost
+  - Semantic Nodix
+  - english
+  - Semantic MediaWiki
 ---
 
 [Soenke Ziesche](http://www.soenkeziesche.org/), who has worked on
@@ -21,9 +24,8 @@ even go to state the following: *if nothing unexpected happens with it,
 the technology was too specific.*
 
 Just the thought that semantic technology in general, and maybe even
-[Semantic MediaWiki](Semantic_MediaWiki "wikilink") in particular, could
+[Semantic MediaWiki](https://en.wikipedia.org/wiki/Semantic_MediaWiki)
+in particular, could
 relief the effects of a natural disaster, or maybe even safe a life,
 this thought is so incredible exciting and rewarding. Thank you so much
 Soenke\!
-
-

@@ -6,7 +6,9 @@ slug: "noch-ein-stoeckchen"
 aliases:
   - "/wiki/Noch_ein_Stöckchen"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - Blogging
 ---
 
 Diesmal von

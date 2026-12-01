@@ -6,7 +6,10 @@ slug: "apricot-ist-keine-farbe"
 aliases:
   - "/wiki/Apricot_ist_keine_Farbe"
 tags:
-  []
+  - linkpost
+  - Nodix
+  - Deutsch
+  - fascinating
 ---
 
 Zumindest nicht für Männer. Es gibt aber einen [kleinen Anteil

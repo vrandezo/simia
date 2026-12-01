@@ -6,19 +6,27 @@ slug: "rollenspiel-und-web-2-0"
 aliases:
   - "/wiki/Rollenspiel_und_Web_2.0"
 tags:
-  []
+  - rpg
+  - Web
+  - Semantic Web
+  - Nodix
+  - Deutsch
+  - Das Schwarze Auge
 ---
 
-Letzte Woche hielt ich in Wien einen Vortrag auf der [Semantics
-2006](Semantics_2006 "wikilink"). Danach wurde ich um ein
-Radio-Interview gebeten, und dabei sprachen wir über das [Semantic
-Web](Semantic_Web "wikilink"), [Web 2.0](Web_2.0 "wikilink") und
+Letzte Woche hielt ich in Wien einen Vortrag auf der
+[Semantics 2006](http://www.semantics2006.net/).
+Danach wurde ich um ein
+Radio-Interview gebeten, und dabei sprachen wir über das
+[Semantic Web](https://de.wikipedia.org/wiki/Semantic_Web),
+[Web 2.0](https://de.wikipedia.org/wiki/Web_2.0) und
 ähnliche Themen -- meine Arbeit halt. Semantic Web, das Web der Daten,
 Web 2.0, das Mitmach-Web (ganz grob).
 
 Plötzlich aber wechselte die Reporterin das Thema, meinte, ich würde ja
-auch an Deutschlands beliebtestem Rollenspiel [Das Schwarze
-Auge](Das_Schwarze_Auge "wikilink") arbeiten. Ob ich den Zuhörern
+auch an Deutschlands beliebtestem Rollenspiel
+[Das Schwarze Auge](https://de.wikipedia.org/wiki/Das_Schwarze_Auge)
+arbeiten. Ob ich den Zuhörern
 erklären könnte, was denn Rollenspiel sei. Und da erklärte ich
 Rollenspiel als Geschichtenerzählen 2.0 -- Geschichtenerzählen zum
 Mitmachen, wo es darum geht, in der Gruppe eine gemeinsame Geschichte zu
@@ -37,5 +45,3 @@ Geschichtenerzählen 2.0 ... toller Vergleich ^^
 :D gefällt mir.
 
 Foobar 2.0 klingt auch viel besser als Mitmach-foobar ;)
-
-

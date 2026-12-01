@@ -6,7 +6,11 @@ slug: "rdf-in-mozilla-2"
 aliases:
   - "/wiki/RDF_in_Mozilla_2"
 tags:
-  []
+  - linkpost
+  - Semantic Web
+  - Semantic Nodix
+  - programming
+  - english
 ---
 
 I read last week [Brendan Eich's post on
@@ -63,5 +67,3 @@ it is meant to integrate?
 
 Just thinking. Would love to see a set of tools based on a plugabble
 knowledge base. I'm afraid, performance would suck. I hope we will see.
-
-

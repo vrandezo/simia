@@ -6,7 +6,8 @@ slug: "semantic-web-patent"
 aliases:
   - "/wiki/Semantic_Web_patent"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 [Tim
@@ -25,5 +26,3 @@ Sheth](http://lsdis.cs.uga.edu/~amit/), host of this year's
 in 2000: [System and method for creating a Semantic
 Web](http://www.google.com/patents?vid=USPAT6311194). My guess would be,
 that is the oldest patent of it.
-
-

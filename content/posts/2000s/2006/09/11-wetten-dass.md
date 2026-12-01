@@ -5,8 +5,10 @@ language: "de"
 slug: "wetten-dass"
 aliases:
   - "/wiki/Wetten,_dass..."
+summary: "Deutsch, verstörend."
 tags:
-  - "Story"
+  - Short Story
+  - Deutsch
 ---
 
 „Hast Du die Titelseite gesehen? Schon wieder eine Story über den 11.

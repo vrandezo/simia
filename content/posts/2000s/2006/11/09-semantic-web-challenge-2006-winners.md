@@ -6,7 +6,9 @@ slug: "semantic-web-challenge-2006-winners"
 aliases:
   - "/wiki/Semantic_Web_Challenge_2006_winners"
 tags:
-  []
+  - Semantic Web
+  - Semantic Nodix
+  - english
 ---
 
 Sorry for the terseness, but I am sitting in the ceremony.
@@ -54,5 +56,3 @@ Huang](http://ontoworld.org/wiki/Zhisheng_Huang))
 
 Congratulations\! It is great to have such great projects to show off\!
 :)
-
-

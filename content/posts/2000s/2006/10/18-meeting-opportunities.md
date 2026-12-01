@@ -6,7 +6,10 @@ slug: "meeting-opportunities"
 aliases:
   - "/wiki/Meeting_opportunities"
 tags:
-  []
+  - trip report
+  - Semantic Web
+  - english
+  - Semantic Nodix
 ---
 
 I read in an [interview in
@@ -43,5 +46,3 @@ So, now, here are the places I will be in the next weeks.
     part of the world
 
 Just mail me if you'd like to meet.
-
-

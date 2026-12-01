@@ -6,7 +6,10 @@ slug: "java-developers-f-the-least"
 aliases:
   - "/wiki/Java_developers_f***_the_least"
 tags:
-  []
+  - linkpost
+  - paper
+  - english
+  - programming
 ---
 
 Andrew Newman conducted a brilliant and significant [study on how often
@@ -36,5 +39,3 @@ too](http://www.aifb.uni-karlsruhe.de/Publikationen/showPublikation?publ_id=975)
 Did anyone compare the results with Yahoo counts or MSN counts or Ask
 counts or whatever? This is not the best scientific practice, I am
 afraid. And I comitted it too. Darn.
-
-

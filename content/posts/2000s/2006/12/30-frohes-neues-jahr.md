@@ -6,11 +6,15 @@ slug: "frohes-neues-jahr"
 aliases:
   - "/wiki/Frohes_Neues_Jahr!"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - trip report
+  - internal
 ---
 
-Letztes Jahr schrieb ich einen langen [2005er
-Abschiedseintrag](Ein_neues_Jahr_steht_an "wikilink"). Dieses Jahr
+Letztes Jahr schrieb ich einen langen
+[2005er Abschiedseintrag](/posts/ein-neues-jahr-steht-an).
+Dieses Jahr
 nicht, nicht etwa weil das Jahr nicht gut zu mir war -- es war sehr gut
 zu mir\! -- sondern einfach, weil mir die Zeit fehlt. Ich muss noch
 packen. In weniger als zwei Stunden beginnt meine Reise nach Indien.

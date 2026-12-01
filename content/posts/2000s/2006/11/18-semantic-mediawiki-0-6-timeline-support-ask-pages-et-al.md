@@ -6,7 +6,9 @@ slug: "semantic-mediawiki-0-6-timeline-support-ask-pages-et-al"
 aliases:
   - "/wiki/Semantic_MediaWiki_0.6:_Timeline_support,_ask_pages,_et_al."
 tags:
-  []
+  - Semantic MediaWiki
+  - Semantic Nodix
+  - english
 ---
 
 It has been quite a while since the last release of [Semantic
@@ -79,5 +81,3 @@ Just a remark: my preferred way to install both MediaWiki and Semantic
 MediaWiki is to pull it directly from the SVN instead of taking the
 releases. It's actually less work and helps you tremendously in keeping
 up to date.
-
-

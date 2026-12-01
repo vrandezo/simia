@@ -6,7 +6,10 @@ slug: "semantic-web-and-web-2-0"
 aliases:
   - "/wiki/Semantic_Web_and_Web_2.0"
 tags:
-  []
+  - linkpost
+  - Semantic Nodix
+  - english
+  - Semantic Web
 ---
 
 I usually don't just point to other blog entries (thus being a bad
@@ -27,5 +30,3 @@ is a better implementation of peer review).
 
 So, go to Benji's post and convince yourself: there is no *"vs"* in
 Semantic Web and Web 2.0.
-
-

@@ -6,7 +6,9 @@ slug: "berlin-berlin-ich-war-jetzt-in-berlin"
 aliases:
   - "/wiki/Berlin,_Berlin,_ich_war_jetzt_in_Berlin..."
 tags:
-  []
+  - trip report
+  - Nodix
+  - Deutsch
 ---
 
 ... und nicht in
@@ -52,5 +54,3 @@ Genau.
 
 Ach ja, und die Arbeit war auch cool. Wahrscheinlich eine der coolsten
 Locations überhaupt: Unter den Linden 1. Direkt an der Museumsinsel.
-
-

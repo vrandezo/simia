@@ -6,7 +6,9 @@ slug: "five-things-you-don-t-know-about-me"
 aliases:
   - "/wiki/Five_things_you_don't_know_about_me"
 tags:
-  []
+  - Nodix
+  - english
+  - blogging
 ---
 
 Well, I don't think I have been tagged yet, but I could be within the
@@ -45,5 +47,3 @@ I bet no one of you knew all of this\! Now, let's tag some people:
 [Valentin](http://vzach.blogspot.com/),
 [Nick](http://inkeyes.blogspot.com/), [Elias](http://torrez.us/),
 [Ralf](http://notausgang.baumgarf.de/). It's your turn.
-
-

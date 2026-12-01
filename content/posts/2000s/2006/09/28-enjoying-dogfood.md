@@ -6,7 +6,9 @@ slug: "enjoying-dogfood"
 aliases:
   - "/wiki/Enjoying_dogfood"
 tags:
-  []
+  - Semantic Web
+  - Semantic Nodix
+  - english
 ---
 
 I guess the blog's title is a metaphor gone awry... well, whatever.
@@ -41,5 +43,3 @@ online community and online gratification is OK for that (or do I
 misunderstand the situation here? I am not a social scientist). But how
 to translate that to an actually offline community that has some online
 extensions like in our case?
-
-

@@ -6,7 +6,9 @@ slug: "iswc-2008-coming-to-karlsruhe"
 aliases:
   - "/wiki/ISWC_2008_coming_to_Karlsruhe"
 tags:
-  []
+  - Semantic Nodix
+  - english
+  - Semantic Web
 ---
 
 Yeah\! [ISWC2006](http://iswc2006.semanticweb.org/) is just starting,
@@ -21,5 +23,3 @@ But, now the news: yesterday it was decided that
 [ISWC2008](ISWC2008 "wikilink") will be hosted by the
 [AIFB](AIFB "wikilink") in Karlsruhe\! It's a pleasure and a honor --
 and I am certainly looking forward to it. Yeah\!
-
-
