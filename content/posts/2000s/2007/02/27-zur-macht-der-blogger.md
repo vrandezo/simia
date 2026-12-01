@@ -6,7 +6,9 @@ slug: "zur-macht-der-blogger"
 aliases:
   - "/wiki/Zur_Macht_der_Blogger"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - blogging
 ---
 
 [sympatexter](http://www.sympatexter.de/) hat einen Eintrag dazu
@@ -96,5 +98,3 @@ heute Klein-Gretchen aus Hintertupfingen ihre handgekrakelten Bilder
 hochladen kann, und sie sofort weltweit zugänglich sind, ist ein Schritt
 auf dem Weg zu einer globalen Gesellschaft. Ein kleiner, ja, aber ein
 notwendiger und auch wichtiger.
-
-

@@ -6,7 +6,8 @@ slug: "building-knowledge-together-extended"
 aliases:
   - "/wiki/Building_knowledge_together_-_extended"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 In case you did not notice yet -- the [CKC2007 Workshop on Social and
@@ -19,5 +20,3 @@ shootout of the tools that have been created in the last few years, and
 get hands on to the differences, problems, and best ideas.
 
 See you in Banff\!
-
-

@@ -6,7 +6,9 @@ slug: "semantic-mediawiki-goes-business"
 aliases:
   - "/wiki/Semantic_MediaWiki_goes_business"
 tags:
-  []
+  - Semantic MediaWiki
+  - Semantic Nodix
+  - english
 ---
 
 ... but not with the developers. [Harry
@@ -39,5 +41,3 @@ February 2nd, 2007.
 
 [Click here for more information about
 Centiare](http://www.centiare.com/Directory:Centiare).
-
-

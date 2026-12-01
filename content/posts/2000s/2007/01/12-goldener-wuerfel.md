@@ -6,7 +6,9 @@ slug: "goldener-wuerfel"
 aliases:
   - "/wiki/Goldener_Würfel"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - blogging
 ---
 
 Nein, kein Rollenspielpreis, das war der Goldene Becher. Vielmehr hatte

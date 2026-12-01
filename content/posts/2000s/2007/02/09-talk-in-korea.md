@@ -6,7 +6,11 @@ slug: "talk-in-korea"
 aliases:
   - "/wiki/Talk_in_Korea"
 tags:
-  []
+  - presentation
+  - trip report
+  - Semantic Nodix
+  - Semantic MediaWiki
+  - english
 ---
 
 If you're around this Tuesday, February 13th, in Seoul, come by the
@@ -16,5 +20,3 @@ lot is happening right now, I will blog about this when I come back from
 Korea, and when the stuff gets fixed).
 
 Looking forward to see you there\!
-
-

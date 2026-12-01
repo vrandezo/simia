@@ -6,7 +6,8 @@ slug: "collaborative-knowledge-construction"
 aliases:
   - "/wiki/Collaborative_Knowledge_Construction"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 The deadline is upcoming\! This weekend the deadline for submissions to
@@ -27,5 +28,3 @@ So, I know you have thought a lot about the topic of collaboratively
 building knowledge -- write your thoughts down\! Send them to us\! Come
 to Banff\! Submit to
 [CKC2007](http://km.aifb.uni-karlsruhe.de/ws/ckc2007)\!
-
-

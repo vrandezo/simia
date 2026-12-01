@@ -14,7 +14,7 @@ tags:
 ~~I can't comment on Tim O'Reilly's blog right now it seems, maybe my
 answer is too long, or it has too many links, or whatever.~~ *It only
 took some time, my mistake.* He blogged about [Semantic
-MediaWiki](Semantic_MediaWiki "wikilink") -- yaay\! I'm a fanboy, really
+MediaWiki](https://en.wikipedia.org/wiki/Semantic_MediaWiki) -- yaay\! I'm a fanboy, really
 -- but he asks *"but why hasn't this approach taken off? Because there's
 no immediate benefit to the user."* So I wanted to answer that.
 
