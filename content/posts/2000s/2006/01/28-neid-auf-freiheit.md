@@ -6,7 +6,10 @@ slug: "neid-auf-freiheit"
 aliases:
   - "/wiki/Neid_auf_Freiheit"
 tags:
-  []
+  - linkpost
+  - blogging
+  - Deutsch
+  - Nodix
 ---
 
 *"Vielleicht klang auch etwas Neid auf euch durch, da die Form von

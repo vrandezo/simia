@@ -6,7 +6,9 @@ slug: "eon2006-deadline-extension"
 aliases:
   - "/wiki/EON2006_deadline_extension"
 tags:
-  []
+  - Semantic Nodix
+  - english
+  - research
 ---
 
 We gave the [workshop on Evaluating Ontologies for the Semantic
@@ -44,5 +46,3 @@ right.
 
 For more, take a peek at the [ontology evaluation workshop
 website](http://km.aifb.uni-karlsruhe.de/ws/eon2006).
-
-

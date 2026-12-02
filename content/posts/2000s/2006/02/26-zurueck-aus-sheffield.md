@@ -6,7 +6,9 @@ slug: "zurueck-aus-sheffield"
 aliases:
   - "/wiki/Zurück_aus_Sheffield"
 tags:
-  []
+  - trip report
+  - Nodix
+  - Deutsch
 ---
 
 Was wirklich gemein ist: die ganze Zeit in Sheffield hat es geregnet und
@@ -21,5 +23,3 @@ Die gute Nachricht: der Vortrag ist phantastisch gelaufen, das ganze
 Review war ein großer Erfolg. Danke allen Daumendrückern. Und danke den
 [nutkidz](http://www.nutkidz.de/), die ebenfalls eine Rolle spielten.
 Mehr dazu bald.
-
-

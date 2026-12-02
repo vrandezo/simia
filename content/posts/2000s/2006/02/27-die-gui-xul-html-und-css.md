@@ -6,7 +6,9 @@ slug: "die-gui-xul-html-und-css"
 aliases:
   - "/wiki/Die_GUI_-_XUL,_HTML_und_CSS"
 tags:
-  []
+  - dsa4wk
+  - Deutsch
+  - Das Schwarze Auge
 ---
 
 Das Herzstück von Mozilla ist die Renderingengine Gecko. Sie liest zum
@@ -53,5 +55,3 @@ sein muss. Etwas, was bei der ersten Version sträflichst vernachlässigt
 wurde.
 
 Nächstes Mal: zum Datenmodell und der Datenhaltung.
-
-

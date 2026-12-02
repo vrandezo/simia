@@ -6,7 +6,9 @@ slug: "architektur"
 aliases:
   - "/wiki/Architektur"
 tags:
-  []
+  - dsa4wk
+  - Das Schwarze Auge
+  - Deutsch
 ---
 
 Die bisherige Version des DSA4 Werkzeugs ist in C++ programmiert. Für
@@ -63,5 +65,3 @@ All dies unterstützt das Mozilla Application Framework von Haus aus.
 Anhand von Thunderbird und Firefox sieht man ja, dass das durchaus zu
 brauchbaren Applikationen führen kann. Ich hoffe, dass es auch hier
 aufgeht.
-
-

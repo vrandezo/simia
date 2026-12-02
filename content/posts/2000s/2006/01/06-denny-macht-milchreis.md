@@ -6,7 +6,9 @@ slug: "denny-macht-milchreis"
 aliases:
   - "/wiki/Denny_macht_Milchreis"
 tags:
-  []
+  - Denny
+  - Deutsch
+  - Nodix
 ---
 
 Heute wollte ich Milchreis kochen. Wie geht das?

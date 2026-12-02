@@ -6,7 +6,9 @@ slug: "wlan-im-zug"
 aliases:
   - "/wiki/WLAN_im_Zug"
 tags:
-  []
+  - trip report
+  - Nodix
+  - Deutsch
 ---
 
 Heute fuhr ich nach Düsseldorf, um bei der [Britischen
@@ -41,5 +43,3 @@ widersprechen.
 
 Na, schauen wir mal, was rauskommt. Bloß blöd, dass das mit dem WLAN
 nicht geklappt hat.
-
-

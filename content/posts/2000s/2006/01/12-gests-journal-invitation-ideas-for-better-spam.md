@@ -6,7 +6,8 @@ slug: "gests-journal-invitation-ideas-for-better-spam"
 aliases:
   - "/wiki/GESTS_journal_invitation!_-_ideas_for_better_spam"
 tags:
-  []
+  - english
+  - Semantic Nodix
 ---
 
 Yeah, isn't that great\! Got an invitation to submit my paper to the
@@ -30,5 +31,3 @@ Web. Personalizing Spam would be sooo easy. Spam could become so much
 more time-consuming to filter out, and much more attractive, if those
 spammers would just harvest [FOAF-data](http://www.foaf-project.org/)
 and semantic exports. I really am surprised they didn't do that yet.
-
-

@@ -6,7 +6,9 @@ slug: "my-erdoes-number"
 aliases:
   - "/wiki/My_Erdös_Number"
 tags:
-  []
+  - Denny
+  - Nodix
+  - english
 ---
 
 After reading a post by
@@ -72,5 +74,3 @@ have now an Erdös number of 3 by the following path:
 *Paul Erdös - Anthony B. Evans - Pascal Hitzler - Denny Vrandečić*
 
 I would be very surprised if this post requires any further updates.
-
-

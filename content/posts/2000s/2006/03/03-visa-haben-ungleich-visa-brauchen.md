@@ -6,7 +6,9 @@ slug: "visa-haben-ungleich-visa-brauchen"
 aliases:
   - "/wiki/Visa_haben_ungleich_Visa_brauchen"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - Croatia
 ---
 
 Als ich vor ein paar Wochen in Dortmund war, um [mein Visum für
@@ -23,5 +25,3 @@ Das mein schönes Visum bis 2008 Gültigkeit hat ist dadurch natürlich
 vollkommen irrelevant geworden.
 
 Menno, das haben *die* doch absichtlich gemacht.
-
-

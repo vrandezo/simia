@@ -6,7 +6,9 @@ slug: "cebit"
 aliases:
   - "/wiki/CeBIT"
 tags:
-  []
+  - trip report
+  - Deutsch
+  - Semantic Nodix
 ---
 
 Am Wochenende war ich auf der [CeBIT](http://www.cebit.de/) arbeiten.
@@ -55,5 +57,3 @@ Hautfarbe haben. Nur die Intensität sei unterschiedlich. Aber die Farbe,
 die ist bei allen gleich.
 
 Was man mit Computern alles lernen kann.
-
-

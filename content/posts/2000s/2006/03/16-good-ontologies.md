@@ -6,7 +6,9 @@ slug: "good-ontologies"
 aliases:
   - "/wiki/Good_ontologies?"
 tags:
-  []
+  - english
+  - Semantic Nodix
+  - ontology evaluation
 ---
 
 We have asked you for your [thoughts and
@@ -61,5 +63,3 @@ interesting programme soon. I was astonished how many people have
 interest in that field, and was intrigued to discover and follow the
 paths lead out by the authors. I am looking forward to May, and the
 [WWW](http://www2006.org/)\!
-
-

@@ -6,7 +6,11 @@ slug: "ein-neuer-anfang"
 aliases:
   - "/wiki/Ein_neuer_Anfang"
 tags:
-  []
+  - Nodix
+  - internal
+  - Deutsch
+  - dsa4wk
+  - Das Schwarze Auge
 ---
 
 Alles, was aufwändiger ist als ein Blog scheint zur Zeit nicht zu
@@ -64,5 +68,3 @@ wann das Programm fertig wird. Aber ich kann versprechen, dass ein neuer
 Anfang gemacht ist. Warum? Weil das nicht Absicht ist, sondern auf
 erstem Code beruht. Zugegeben, bisher nur auf meiner Platte. Aber sobald
 es vorzeigbar ist, auch wieder auf SourceForge im CVS.
-
-

@@ -6,7 +6,9 @@ slug: "ein-halbes-jahrzehnt-nodix"
 aliases:
   - "/wiki/Ein_halbes_Jahrzehnt_Nodix"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - jubilee
 ---
 
 Vor genau fünf Jahren habe ich Nodix begründet. Wie jedes Jahr
@@ -76,5 +78,3 @@ weiter wachsen.
 
 Also, auf in die zweite Hälfte des Jahrzehnts\! Eine drittelmillion soll
 der Zähler am Jahresende anzeigen\!
-
-

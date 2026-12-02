@@ -6,7 +6,9 @@ slug: "in-sheffield"
 aliases:
   - "/wiki/In_Sheffield"
 tags:
-  []
+  - trip report
+  - Nodix
+  - Deutsch
 ---
 
 Die Stadt aus Stahl. [Sheffield](http://en.wikipedia.org/wiki/Sheffield)
