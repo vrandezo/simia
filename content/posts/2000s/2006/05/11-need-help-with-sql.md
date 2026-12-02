@@ -6,7 +6,9 @@ slug: "need-help-with-sql"
 aliases:
   - "/wiki/Need_help_with_SQL"
 tags:
-  []
+  - Semantic Nodix
+  - Semantic MediaWiki
+  - english
 ---
 
 But I have no time to write it down... I will sketch my problem, and
@@ -191,5 +193,3 @@ Oh, and if you solved this -- or have an idea -- it would be nice if it
 worked with MySQL 4.0, i.e. without Subqueries.
 
 Any ideas?
-
-

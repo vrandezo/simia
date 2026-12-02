@@ -6,7 +6,10 @@ slug: "owl-luna-nicer-latex-owl-xml-to-abstract-syntax-and-more"
 aliases:
   - "/wiki/OWL_luna,_nicer_latex,_OWL/XML_to_Abstract_Syntax,_and_more"
 tags:
-  []
+  - owl tools
+  - Semantic Nodix
+  - english
+  - Semantic Web
 ---
 
 After a long hiatus, due to some technical problems, finally I could
@@ -41,5 +44,3 @@ features I am working on, that have to do with ontology evaluation and
 more.
 
 Have fun with the tools\! And send me your comments, wishes, critiques\!
-
-

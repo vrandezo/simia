@@ -6,7 +6,9 @@ slug: "preisschock"
 aliases:
   - "/wiki/Preisschock"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - trip report
 ---
 
 Innerlich beschwerte ich mich über das teure Zimmer. Gestern erfuhr ich,

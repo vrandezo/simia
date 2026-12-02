@@ -6,7 +6,9 @@ slug: "semantic-mediawiki-0-4-knowledge-inside"
 aliases:
   - "/wiki/Semantic_Mediawiki_0.4_-_Knowledge_Inside!"
 tags:
-  []
+  - Semantic MediaWiki
+  - Semantic Nodix
+  - english
 ---
 
 Until now, [Semantic MediaWiki](Semantic_MediaWiki "wikilink") was kind
@@ -49,5 +51,3 @@ list:
 Thanks to everyone who contributed and still contributes to the
 project\! And, connected to this, thanks to the answers to my last blog
 entry -- I will write more on this tomorrow.
-
-

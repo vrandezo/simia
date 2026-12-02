@@ -6,7 +6,9 @@ slug: "research-visit"
 aliases:
   - "/wiki/Research_visit"
 tags:
-  []
+  - trip report
+  - Semantic Nodix
+  - english
 ---
 
 So, I have arrived for my very first longer research visit. I am staying
@@ -30,5 +32,3 @@ we will have a common framework for Ontology Evaluation. And I am not
 talking about this paper frameworks -- you know, that are presented in
 papers with titles starting *"Towards a..."* or *"A framework for..."*.
 No, but real software, stuff you can download, and play with.
-
-

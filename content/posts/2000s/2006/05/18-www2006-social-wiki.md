@@ -6,7 +6,10 @@ slug: "www2006-social-wiki"
 aliases:
   - "/wiki/WWW2006_social_wiki"
 tags:
-  []
+  - trip report
+  - Semantic Nodix
+  - english
+  - Semantic MediaWiki
 ---
 
 The [WWW2006](http://www2006.org/) conference next week has a [social
@@ -24,5 +27,3 @@ MediaWiki](Semantic_MediaWiki "wikilink").
 Yay\!
 
 Let's show how cool this thing can get\!
-
-

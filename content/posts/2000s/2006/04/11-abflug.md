@@ -6,7 +6,9 @@ slug: "abflug"
 aliases:
   - "/wiki/Abflug"
 tags:
-  []
+  - trip report
+  - Nodix
+  - Deutsch
 ---
 
 Ich habe [Schwesterchen](Schwesterchen "wikilink")

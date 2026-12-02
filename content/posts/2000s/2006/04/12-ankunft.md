@@ -6,7 +6,9 @@ slug: "ankunft"
 aliases:
   - "/wiki/Ankunft"
 tags:
-  []
+  - trip report
+  - Deutsch
+  - Nodix
 ---
 
 Ich hoffe, der Steuerzahler weiß zu schätzen, dass ich mich gestern für
@@ -35,5 +37,3 @@ kühl, schattig und windig.
 
 Dafür schlief ich zunächst mal 12 Stunden durch. Wow. Mache ich sonst
 nie. Jetzt bin ich erholt und bei der Arbeit. Und es macht Spaß.
-
-

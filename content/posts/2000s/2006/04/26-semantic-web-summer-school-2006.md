@@ -6,7 +6,9 @@ slug: "semantic-web-summer-school-2006"
 aliases:
   - "/wiki/Semantic_Web_Summer_School_2006"
 tags:
-  []
+  - linkpost
+  - Semantic Nodix
+  - english
 ---
 
 The [Summer School for the Semantic Web and Ontological

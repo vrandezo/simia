@@ -6,7 +6,9 @@ slug: "rom-mit-vielen-gesichtern"
 aliases:
   - "/wiki/Rom_mit_vielen_Gesichtern"
 tags:
-  []
+  - trip report
+  - Nodix
+  - Deutsch
 ---
 
 Man läuft durch Rom, und man sieht, es ist die Stadt der Päpste. Überall
@@ -41,12 +43,10 @@ Lange, wehende Mäntel, große blitzende Knöpfe, und ein Ritter, der im
 Eingang steht, weit hinten, im Dunkeln, und sich nie bewegt, auf sein
 Schwert gestützt, mit einem großen Helm. Denke nicht, dass er gegen
 einen Bewaffneten mit 'ner Schusswaffe auch nur den Hauch einer Chance
-hätte, aber er sieht so morsmäßig cool aus\!
+hätte, aber er sieht so mordsmäßig cool aus\!
 
 Und schließlich, nach dem vielen Gelaufe, wird es dunkel, und dann merkt
 man, dass Rom auch eine Stadt der jungen Leute ist, mit unzähligen
 Kleinen und manchen Großen Bars, und viel Leben auf der Straße. Rom hat
 unglaublich viele Gesichter, aber ich nehme an, in einer Stadt mit 2800
 Jahren Geschichte sammelt sich halt mit der Zei was an...
-
-

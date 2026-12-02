@@ -6,7 +6,9 @@ slug: "semantic-mediawiki-0-3"
 aliases:
   - "/wiki/Semantic_Mediawiki_0.3"
 tags:
-  []
+  - Semantic MediaWiki
+  - Semantic Nodix
+  - english
 ---
 
 ''Yay\! [Markus "the Sorcerer" Krötzsch](Markus_Krötzsch "wikilink")
@@ -55,5 +57,3 @@ Markus
 P.S.: I am not available during the weekend. Upgrading existing wikis
 should work (it's what we do all the time ;), but be aware that there is
 not going to be much support during the next three days.
-
-

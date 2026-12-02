@@ -6,7 +6,8 @@ slug: "weltuntergang"
 aliases:
   - "/wiki/Weltuntergang"
 tags:
-  []
+  - Nodix
+  - Deutsch
 ---
 
 Gestern war der 6.6.6.
@@ -17,5 +18,3 @@ Zahlenmystiker die Welt untergegangen sein.
 (Übrigens war schon zum zweiten Mal der 6.6.6. [Vor 1000
 Jahren](http://de.wikipedia.org/wiki/1006) hat das mit dem Weltuntergang
 auch nicht geklappt.)
-
-

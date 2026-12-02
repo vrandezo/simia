@@ -6,7 +6,9 @@ slug: "dl-riddle"
 aliases:
   - "/wiki/DL_Riddle"
 tags:
-  []
+  - Semantic Nodix
+  - logics
+  - english
 ---
 
 Yesterday we stumbled upon quite a hard description logics problem. At
@@ -41,5 +43,3 @@ Welty](http://domino.research.ibm.com/comm/research_people.nsf/pages/welty.index
 see his paper at
 [FOIS2006](http://www.formalontology.org/fois-2006/fois-2006.htm/) if
 you like more info)
-
-

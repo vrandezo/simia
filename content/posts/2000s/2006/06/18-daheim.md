@@ -6,12 +6,12 @@ slug: "daheim"
 aliases:
   - "/wiki/Daheim"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - Croatia
 ---
 
-Nach einer Woche in [Montenegro](ESWC2006_is_over "wikilink") bin ich
-jetzt in [Kroatien](Kroatien "wikilink") angekommen. Und genieße.
+Nach einer Woche in [Montenegro](/posts/eswc2006-is-over) bin ich
+jetzt in Kroatien angekommen. Und genieße.
 
 Offline.
-
-

@@ -6,7 +6,10 @@ slug: "eswc2006-is-over"
 aliases:
   - "/wiki/ESWC2006_is_over"
 tags:
-  []
+  - Semantic Nodix
+  - english
+  - trip report
+  - Semantic Web
 ---
 
 I have been the week in Budva, Montenegro, at the
@@ -34,5 +37,3 @@ Now I am in Croatia, and taking my first real break since I started on
 the Semantic Web. Offline for three weeks.
 
 Yay.
-
-
