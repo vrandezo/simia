@@ -1,7 +1,6 @@
 ---
 title: Michael Caine
 date: 2026-12-01
-weight: 20
 slug: michael-caine
 language: en
 tags:
