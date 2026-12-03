@@ -8,7 +8,7 @@ aliases:
 tags:
   - Semantic Nodix
   - Social Web
-  = english
+  - english
 ---
 
 Thanks [Josef](http://zapisky.info/), thanks
