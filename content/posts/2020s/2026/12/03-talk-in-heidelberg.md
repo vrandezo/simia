@@ -10,7 +10,17 @@ tags:
   - AI
   - knowledge representation
 ---
-Today, if you should be in Heidelberg and are interested in AI, Knowledge Graphs, and such -- Larry Swanson will be making Three Predictions for Semantic Technology in 2027, Federico Gutt will ask since AI Can Build the Ontology, Who Owns the Meaning?, and we can also see Andrea Splendiani and Sebastian Schmidt. I am going to take us Beyond Graphs: Knowledge Representation in the Age of LLMs.
+Today, if you should be in Heidelberg and are interested in AI,
+Knowledge Graphs, and such --
+[Larry Swanson](https://www.larryswanson.com/)
+will be making Three Predictions for Semantic Technology in 2027,
+[Federico Gutt](https://www.linkedin.com/in/federico-gutt/)
+will ask since AI Can Build the Ontology, Who Owns the Meaning?,
+and we can also see
+[Andrea Splendiani](http://sgtp.net/)
+and
+[Sebastian Schmidt](https://linkedin.com/in/sebastianschmidt1).
+I am going to take us Beyond Graphs: Knowledge Representation in the Age of LLMs.
 
 Today, 18:30, Heidelberg. The event is free. Please register.
 
