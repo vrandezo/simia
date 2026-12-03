@@ -23,7 +23,7 @@ theme = 'PaperMod'
 
   [params.homeInfoParams]
     Title = "Simia"
-    Content = "The blog by Denny Vrandečić. Some posts in english, some in german."
+    Content = "The blog by [Denny Vrandečić](/pages/denny). Some posts in english, some in german."
 
   [[params.socialIcons]]
     name = "wikipedia"
