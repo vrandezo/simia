@@ -6,7 +6,9 @@ slug: "komplette-nutkidz"
 aliases:
   - "/wiki/Komplette_nutkidz"
 tags:
-  []
+  - nutkidz
+  - Nodix
+  - Deutsch
 ---
 
 Yeah\! Die [nutkidz](nutkidz "wikilink") sind wieder vollständig online.

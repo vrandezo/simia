@@ -6,7 +6,9 @@ slug: "du-nimmst-meine-schnalle-ich-nehm-deine"
 aliases:
   - "/wiki/Du_nimmst_meine_Schnalle,_ich_nehm_Deine..."
 tags:
-  []
+  - linkpost
+  - Deutsch
+  - Nodix
 ---
 
 Tja, manchmal denkt man, dass es eigentlich ganz einfach ist: ich bin

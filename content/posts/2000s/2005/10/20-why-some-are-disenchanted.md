@@ -6,14 +6,17 @@ slug: "why-some-are-disenchanted"
 aliases:
   - "/wiki/Why_some_are_disenchanted"
 tags:
-  []
+  - Semantic Nodix
+  - english
+
 ---
 
-In a [comment to my last blog
-entry](RDF_is_not_just_for_dreamers_Comment_1 "wikilink"), [Christopher
-St John](http://artofsystems.blogspot.com/) wrote:
+In a
+[comment to my last blog entry](/posts/rdf-is-not-just-for-dreamers),
+[Christopher St John](http://artofsystems.blogspot.com/)
+wrote:
 
-*"I suffered through the 80's Knowledge Representation fad, both
+* "I suffered through the 80's Knowledge Representation fad, both
 academically in the AI program at Edinburgh and as a practitioner at the
 only company ever to produce a commercial system written in Prolog (that
 wasn't a Prolog development system.) So I'm familiar with the problems
@@ -52,8 +55,8 @@ The much more important point that Christopher addresses is his own
 disenchantment with the Knowledge Represenation research in the 80s, and
 probably by many people with the AI research a generation before. So the
 Semantic Web may just seem as the third generation of futile
-technologies to solve [AI-complete
-problems](http://en.wikipedia.org/wiki/AI-complete).
+technologies to solve
+[AI-complete problems](http://en.wikipedia.org/wiki/AI-complete).
 
 There were some pretty impressive results from AI and KR, and the
 Semantic Web people build on that. Some more, some less - some too much
@@ -74,4 +77,5 @@ researcher. I have no idea if the things I do will work.
 But I strongly believe it will and I will invest my time and part of my
 life towards this goal. And so do dozens of dozens other people. Let's
 hope that some nice thing will be created in the course of our work.
-Like [RDF](RDF_is_not_just_for_dreamers "wikilink").
+Like
+[RDF](/posts/rdf-is-not-just-for-dreamers).

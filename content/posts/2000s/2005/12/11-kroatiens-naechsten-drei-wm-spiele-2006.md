@@ -6,7 +6,11 @@ slug: "kroatiens-naechsten-drei-wm-spiele-2006"
 aliases:
   - "/wiki/Kroatiens_nächsten_drei_WM_Spiele_2006"
 tags:
-  []
+  - sports
+  - Croatia
+  - Nodix
+  - Deutsch
+  - prediction
 ---
 
 Nachdem gestern die ziemlich sicheren Spiele aufgeschrieben wurde, hier

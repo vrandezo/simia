@@ -6,7 +6,8 @@ slug: "a-blog-for-the-aifb"
 aliases:
   - "/wiki/A_blog_for_the_AIFB"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 Although I blogged here about the [AIFB](AIFB "wikilink") as well - the

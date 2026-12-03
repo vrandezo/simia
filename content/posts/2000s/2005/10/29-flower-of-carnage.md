@@ -6,7 +6,10 @@ slug: "flower-of-carnage"
 aliases:
   - "/wiki/Flower_of_Carnage"
 tags:
-  []
+  - poem
+  - Nodix
+  - Deutsch
+  - movie
 ---
 
 <table>

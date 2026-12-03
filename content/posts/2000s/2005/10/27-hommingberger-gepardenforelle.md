@@ -6,7 +6,9 @@ slug: "hommingberger-gepardenforelle"
 aliases:
   - "/wiki/Hommingberger_Gepardenforelle"
 tags:
-  []
+  - linkpost
+  - Nodix
+  - Deutsch
 ---
 
 Ich kann mir zwar nicht vorstellen, dass es ernsthaft hilft, aber

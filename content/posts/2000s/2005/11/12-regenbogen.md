@@ -6,7 +6,9 @@ slug: "regenbogen"
 aliases:
   - "/wiki/Regenbogen"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - trip report
 ---
 
 Ich bin gerade in Galway, und hier regnet es ständig. Wirklich. Zwar
@@ -16,6 +18,9 @@ Dafür wurde ich heute mit einem schier unglaublichen Regenbogen belohnt:
 er ging wirklich über den ganzen Horizont, ein vollständiger Bogen\! So
 was habe ich noch nie gesehen. Das Bild ist untertrieben, deutlich, in
 Wirklichkeit schien er noch viel heller.
+
+[![Regenbogen über Galway](/images/galway-rainbow.jpg)](/images/galway-rainbow.jpg)
+
 
 Besonders spannend war, dass er kaum zwei-, dreihundert Meter entfernt
 aus dem Wasser zu steigen schien. Nicht irgendwo weit weg, er war direkt

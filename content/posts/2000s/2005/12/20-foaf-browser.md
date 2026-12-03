@@ -6,7 +6,9 @@ slug: "foaf-browser"
 aliases:
   - "/wiki/FOAF_browser"
 tags:
-  []
+  - Semantic Nodix
+  - Social Web
+  = english
 ---
 
 Thanks [Josef](http://zapisky.info/), thanks

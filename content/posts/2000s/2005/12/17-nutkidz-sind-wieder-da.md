@@ -6,7 +6,9 @@ slug: "nutkidz-sind-wieder-da"
 aliases:
   - "/wiki/Nutkidz_sind_wieder_da!"
 tags:
-  []
+  - nutkidz
+  - Nodix
+  - Deutsch
 ---
 
 Auf [nutkidz.de](http://nutkidz.de) finden sich die ersten drei Folgen

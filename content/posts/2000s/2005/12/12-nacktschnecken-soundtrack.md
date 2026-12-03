@@ -6,7 +6,11 @@ slug: "nacktschnecken-soundtrack"
 aliases:
   - "/wiki/Nacktschnecken_-_Soundtrack?"
 tags:
-  []
+  - music
+  - movie
+  - review
+  - Nodix
+  - Deutsch
 ---
 
 Heute in der Sneak gewesen im Stuttgarter Metropol - wie fast jeden

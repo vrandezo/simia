@@ -6,7 +6,8 @@ slug: "annotating-axioms-in-owl-reloaded"
 aliases:
   - "/wiki/Annotating_axioms_in_OWL_-_Reloaded"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 *Yesterday I sent a [lengthy

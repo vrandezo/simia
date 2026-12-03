@@ -6,7 +6,9 @@ slug: "nodix-schon-wieder-angegriffen"
 aliases:
   - "/wiki/Nodix_schon_wieder_angegriffen"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - internal
 ---
 
 Nachdem die Nodix-Seiten schon [vor ein paar Wochen Opfer eines Angriffs

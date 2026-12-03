@@ -6,7 +6,9 @@ slug: "iswc-impressions"
 aliases:
   - "/wiki/ISWC_impressions"
 tags:
-  []
+  - trip report
+  - Semantic Nodix
+  - english
 ---
 
 The [ISWC 2005](http://iswc2005.semanticweb.org/) is over, but I'm still

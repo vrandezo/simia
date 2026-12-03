@@ -6,7 +6,9 @@ slug: "new-tagline-is-my-new-year-s-resolution"
 aliases:
   - "/wiki/New_tagline_is_my_New_Year's_resolution"
 tags:
-  []
+  - internal
+  - Semantic Nodix
+  - english
 ---
 
 I just changed the tagline of this blog. The old one was rather, hmm,

@@ -6,7 +6,8 @@ slug: "kaon2-owl-tools-v0-23"
 aliases:
   - "/wiki/KAON2_OWL_Tools_V0.23"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 A few days ago I packaged the new release of the [KAON2 OWL

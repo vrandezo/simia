@@ -6,7 +6,8 @@ slug: "job-at-the-aifb"
 aliases:
   - "/wiki/Job_at_the_AIFB"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 Are you interested in the Semantic Web? (Well, probably yes or else you

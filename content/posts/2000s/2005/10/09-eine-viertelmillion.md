@@ -6,7 +6,9 @@ slug: "eine-viertelmillion"
 aliases:
   - "/wiki/Eine_Viertelmillion"
 tags:
-  []
+  - jubilee
+  - Deutsch
+  - Nodix
 ---
 
 Heute Nacht überschritt die Zahl der Besucher der Nodix-Webseiten die

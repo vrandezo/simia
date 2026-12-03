@@ -6,7 +6,11 @@ slug: "kroatiens-erste-drei-wm-spiele-2006"
 aliases:
   - "/wiki/Kroatiens_erste_drei_WM_Spiele_2006"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - Croatia
+  - sports
+  - prediction
 ---
 
 Gestern wurde ich durch die Nachricht, dass die WM Gruppen ausgelost

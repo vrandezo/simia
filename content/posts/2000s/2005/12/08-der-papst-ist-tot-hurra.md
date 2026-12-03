@@ -6,7 +6,9 @@ slug: "der-papst-ist-tot-hurra"
 aliases:
   - "/wiki/Der_Papst_ist_tot,_Hurra?"
 tags:
-  []
+  - linkpost
+  - Deutsch
+  - Nodix
 ---
 
 Die [Umfrage Perspektive

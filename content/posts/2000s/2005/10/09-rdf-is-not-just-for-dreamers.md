@@ -6,7 +6,9 @@ slug: "rdf-is-not-just-for-dreamers"
 aliases:
   - "/wiki/RDF_is_not_just_for_dreamers"
 tags:
-  []
+  - Semantic Nodix
+  - english
+  - vision
 ---
 
 Sometimes I stumble upon posts that leave me wonder, what actually do

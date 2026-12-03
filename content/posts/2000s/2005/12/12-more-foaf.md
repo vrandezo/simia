@@ -6,7 +6,10 @@ slug: "more-foaf"
 aliases:
   - "/wiki/More_FOAF"
 tags:
-  []
+  - Semantic Nodix
+  - Semantic Web
+  - Social Web
+  - english
 ---
 
 Wow, I never can't get enough FOAF :) Besides my [Nodix-FOAF

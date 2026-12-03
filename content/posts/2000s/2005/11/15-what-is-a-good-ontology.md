@@ -6,7 +6,8 @@ slug: "what-is-a-good-ontology"
 aliases:
   - "/wiki/What_is_a_good_ontology?"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 You know? Go ahead, tell me\!

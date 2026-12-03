@@ -6,7 +6,8 @@ slug: "kaon2-and-prot-g"
 aliases:
   - "/wiki/KAON2_and_Protégé"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 [KAON2](KAON2 "wikilink") is the Karlsruhe Ontology infrastructure. It

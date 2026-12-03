@@ -6,7 +6,9 @@ slug: "fellow-bloggers"
 aliases:
   - "/wiki/Fellow_bloggers"
 tags:
-  []
+  - blogging
+  - Semantic Nodix
+  - english
 ---
 
 Just a few pointers to people with blogs I usually follow:

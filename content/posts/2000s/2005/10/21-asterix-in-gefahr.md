@@ -6,7 +6,10 @@ slug: "asterix-in-gefahr"
 aliases:
   - "/wiki/Asterix_in_Gefahr"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - comic
+  - review
 ---
 
 Dieser Tage erschien der 33. Band der

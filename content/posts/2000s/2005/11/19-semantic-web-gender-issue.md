@@ -6,14 +6,15 @@ slug: "semantic-web-gender-issue"
 aliases:
   - "/wiki/Semantic_Web_Gender_Issue"
 tags:
-  []
+  - Semantic Nodix
+  - english
 ---
 
 Well, at least they went quite a way. With [Google
 Base](http://base.google.com/) one can create new types of entities,
 entities themselves, and search for them. I am not too sure about the
 User Interface yet, but it's surely one of the best actually running
-onbig amounts of data. Nice query refinement, really.
+on big amounts of data. Nice query refinement, really.
 
 But heck, there's one thing that scares me off. I was looking today for
 all the people interested in the Semantic Web, and there are already

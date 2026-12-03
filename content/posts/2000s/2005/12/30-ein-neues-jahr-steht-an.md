@@ -6,7 +6,10 @@ slug: "ein-neues-jahr-steht-an"
 aliases:
   - "/wiki/Ein_neues_Jahr_steht_an"
 tags:
-  []
+  - time
+  - Nodix
+  - Deutsch
+  - internal
 ---
 
 2005 war ein gutes Jahr. Ich werde es vermissen. Und dennoch freue ich

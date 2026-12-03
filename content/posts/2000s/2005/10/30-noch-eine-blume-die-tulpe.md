@@ -6,7 +6,10 @@ slug: "noch-eine-blume-die-tulpe"
 aliases:
   - "/wiki/Noch_eine_Blume:_die_Tulpe"
 tags:
-  []
+  - Nodix
+  - Deutsch
+  - linkpost
+  - fascinating
 ---
 
 Überraschend: auf n-tv lief gerade ein Bericht über die Geschichte der
