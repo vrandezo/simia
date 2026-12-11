@@ -3,11 +3,13 @@ title: Knowledge Management award
 date: 2026-12-11
 slug: knowledge-management-award
 language: English
+aliases: []
 tags:
   - Simia
   - english
   - Denny
   - knowledge
+  - presentation
 ---
 I am touched and honored to receive the Knowledge Management award 2026 in the category Individual KM pioneer. I will receive the award next week in Vienna (that will be in English), and also speak there about 25 years of Wikipedia (that will be in German). [Here's a link to register to the event](https://eveeno.com/agendawissen).  
   
